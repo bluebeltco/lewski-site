@@ -325,7 +325,11 @@ const Index = () => {
                   X <ArrowUpRight className="ml-1 h-4 w-4" />
                 </a>
               </Button>
-              {/* INSTAGRAM */}
+              <Button asChild size="lg" variant="outline" className="rounded-full">
+                <a href="https://www.instagram.com/sweet.lew_/" target="_blank" rel="noreferrer">
+                  Instagram <ArrowUpRight className="ml-1 h-4 w-4" />
+                </a>
+              </Button>
             </div>
           </div>
         </section>
