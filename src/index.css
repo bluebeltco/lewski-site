@@ -31,29 +31,29 @@
   }
 
   .dark {
-    --background: 220 13% 6%;
-    --foreground: 220 14% 96%;
-    --card: 220 13% 8%;
-    --card-foreground: 220 14% 96%;
-    --popover: 220 13% 8%;
-    --popover-foreground: 220 14% 96%;
-    --primary: 220 14% 96%;
-    --primary-foreground: 220 13% 9%;
-    --secondary: 220 13% 12%;
-    --secondary-foreground: 220 14% 96%;
-    --muted: 220 13% 11%;
-    --muted-foreground: 220 9% 60%;
-    --accent: 217 91% 60%;
+    --background: 214 60% 14%;
+    --foreground: 210 40% 97%;
+    --card: 214 52% 18%;
+    --card-foreground: 210 40% 97%;
+    --popover: 214 52% 18%;
+    --popover-foreground: 210 40% 97%;
+    --primary: 210 40% 97%;
+    --primary-foreground: 214 60% 14%;
+    --secondary: 215 45% 18%;
+    --secondary-foreground: 210 40% 97%;
+    --muted: 214 45% 20%;
+    --muted-foreground: 213 30% 75%;
+    --accent: 210 95% 65%;
     --accent-foreground: 0 0% 100%;
     --destructive: 0 62% 50%;
-    --destructive-foreground: 220 14% 96%;
-    --border: 220 13% 14%;
-    --input: 220 13% 14%;
-    --ring: 217 91% 60%;
+    --destructive-foreground: 210 40% 97%;
+    --border: 214 38% 27%;
+    --input: 214 38% 24%;
+    --ring: 210 95% 65%;
 
-    --hairline: 220 13% 14%;
-    --surface: 220 13% 8%;
-    --surface-elevated: 220 13% 10%;
+    --hairline: 214 38% 26%;
+    --surface: 214 52% 18%;
+    --surface-elevated: 214 48% 21%;
   }
 }
 
@@ -87,7 +87,7 @@
   }
 
   .hero-glow {
-    background: radial-gradient(ellipse 80% 50% at 50% 0%, hsl(217 91% 60% / 0.12), transparent 70%);
+    background: radial-gradient(ellipse 80% 50% at 50% 0%, hsl(210 95% 60% / 0.28), transparent 70%);
   }
 
   .hairline {

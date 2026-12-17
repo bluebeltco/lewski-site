@@ -51,7 +51,7 @@ const Index = () => {
       <header className="fixed top-0 inset-x-0 z-50 backdrop-blur-md bg-background/70 border-b hairline">
         <div className="max-w-5xl mx-auto px-6 h-14 flex items-center justify-between">
           <a href="#" className="font-semibold tracking-tight">
-            Lewski<span className="text-muted-foreground">.ca</span>
+            Michael Lewski
           </a>
           <nav className="hidden sm:flex items-center gap-8 text-sm text-muted-foreground">
             <a href="#about" className="hover:text-foreground transition-colors">About</a>
@@ -65,7 +65,7 @@ const Index = () => {
 
       <main className="max-w-5xl mx-auto px-6">
         {/* Hero */}
-        <section className="relative pt-40 pb-32 md:pt-56 md:pb-40">
+        <section className="relative pt-24 pb-12 md:pt-32 md:pb-16">
           <div className="absolute inset-0 hero-glow pointer-events-none -z-10" />
           <div className="flex items-center gap-2 text-xs text-muted-foreground mb-6 reveal">
             <span className="h-1.5 w-1.5 rounded-full bg-emerald-500 animate-pulse" />
@@ -247,7 +247,7 @@ const Index = () => {
             {experience.map((e) => (
               <li
                 key={e.role + e.org}
-                className="grid grid-cols-12 gap-4 py-5 md:py-6 group hover:bg-[hsl(var(--surface-elevated))] transition-colors px-2 -mx-2 rounded-md"
+                className="grid grid-cols-12 gap-4 py-3 md:py-4 group hover:bg-[hsl(var(--surface-elevated))] transition-colors px-2 -mx-2 rounded-md"
               >
                 <span className="col-span-12 md:col-span-5 font-medium">{e.role}</span>
                 <span className="col-span-8 md:col-span-5 text-muted-foreground">{e.org}</span>
@@ -261,7 +261,7 @@ const Index = () => {
 
         {/* Writing */}
         <Section id="writing" label="04 / Writing">
-          <div className="flex items-end justify-between flex-wrap gap-4 mb-10">
+          <div className="flex items-end justify-between flex-wrap gap-4 mb-8">
             <h2 className="text-2xl md:text-3xl font-medium tracking-tight max-w-md text-balance">
               Notes on the trades, hiring and the people who build things.
             </h2>
@@ -296,9 +296,9 @@ const Index = () => {
         </Section>
 
         {/* Contact */}
-        <section id="contact" className="py-32 md:py-40">
+        <section id="contact" className="py-10 md:py-14">
           <div className="max-w-3xl">
-            <div className="font-mono text-xs uppercase tracking-widest text-muted-foreground mb-8">
+            <div className="font-mono text-xs uppercase tracking-widest text-muted-foreground mb-6">
               05 / Contact
             </div>
             <h2 className="text-5xl md:text-7xl font-semibold tracking-tight text-balance leading-[1.05]">
@@ -316,15 +316,16 @@ const Index = () => {
                 </a>
               </Button>
               <Button asChild size="lg" variant="outline" className="rounded-full">
-                <a href="https://calendly.com/mike-bluebelt/quick-call" target="_blank" rel="noreferrer">
-                  Book a call <ArrowUpRight className="ml-1 h-4 w-4" />
-                </a>
-              </Button>
-              <Button asChild size="lg" variant="outline" className="rounded-full">
                 <a href="https://www.linkedin.com/in/lewski-m/" target="_blank" rel="noreferrer">
                   LinkedIn <ArrowUpRight className="ml-1 h-4 w-4" />
                 </a>
               </Button>
+              <Button asChild size="lg" variant="outline" className="rounded-full">
+                <a href="https://x.com/lewski__" target="_blank" rel="noreferrer">
+                  X <ArrowUpRight className="ml-1 h-4 w-4" />
+                </a>
+              </Button>
+              {/* INSTAGRAM */}
             </div>
           </div>
         </section>
@@ -350,8 +351,8 @@ const Section = ({
   label: string;
   children: React.ReactNode;
 }) => (
-  <section id={id} className="py-24 md:py-32 border-t hairline">
-    <div className="font-mono text-xs uppercase tracking-widest text-muted-foreground mb-12">
+  <section id={id} className="py-10 md:py-14 border-t hairline">
+    <div className="font-mono text-xs uppercase tracking-widest text-muted-foreground mb-6">
       {label}
     </div>
     {children}
